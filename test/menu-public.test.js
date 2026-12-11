@@ -46,3 +46,15 @@ test('API failure clears old data and offers consultation',async()=>{
  const container={innerHTML:'stale',replaceChildren(){this.innerHTML='';}},status={textContent:''};
  try{await publicMenu.mount(container,status,'detail');assert.equal(container.innerHTML,'');assert.match(status.textContent,/公式LINE/);}finally{global.fetch=original;}
 });
+
+ test('both public pages include exactly one analytics configuration and privacy disclosure',()=>{
+ for(const file of ['index.html','pricing.html']){
+  const h=fs.readFileSync(require.resolve('../'+file),'utf8');
+  assert.equal(h.split('https://www.googletagmanager.com/gtag/js?id=G-ZTFCN32T71').length-1,1);
+  assert.equal(h.split("gtag('config', 'G-ZTFCN32T71'").length-1,1);
+  assert.ok(h.indexOf('gtag/js?id=')<h.indexOf('</head>'));
+  assert.ok(h.includes('allow_google_signals: false, allow_ad_personalization_signals: false'));
+  assert.ok(h.includes('アクセス解析について'));assert.ok(h.includes('tools.google.com/dlpage/gaoptout'));
+  assert.ok(!h.includes('googletagmanager.com/gtm.js'));
+ }
+ });
