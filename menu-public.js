@@ -36,7 +36,7 @@
  const names={fixed:'一律',small:'少量',medium:'中量',large:'多量'};
  const priceGrid=(keys,prices)=>'<div class="price-grid">'+keys.map(k=>'<div><small>'+esc(names[k]||k)+'</small><b>¥'+yen(prices[k])+'</b></div>').join('')+'</div>';
  const activeCourses=m=>Object.entries(m.courses).filter(([,c])=>c.active!==false);
- const groupOrder=m=>m.version===NEXT?['handwash','prevent','reset','gloss','resin','nano_carbon']:['handwash','prevent','reset','fill_gloss','standard','premium'];
+ const groupOrder=m=>m.version===NEXT?['handwash','prevent','reset','gloss','nano_carbon','resin']:['handwash','prevent','reset','fill_gloss','standard','premium'];
  function orderedCourses(m){return groupOrder(m).map(k=>[k,m.courses[k]]).filter(([,c])=>c.active!==false);}
  const min=o=>Math.min(...Object.values(o.prices));
  const row=(name,desc,amount)=>'<div class="service-row"><h4>'+esc(name)+'</h4><p>'+esc(desc)+'</p><strong>'+yen(amount)+'円〜</strong></div>';

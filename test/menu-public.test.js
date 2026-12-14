@@ -58,3 +58,17 @@ test('API failure clears old data and offers consultation',async()=>{
   assert.ok(!h.includes('googletagmanager.com/gtm.js'));
  }
  });
+
+
+test('2027 public coating cards are ordered GLOSS, NANO CARBON, RESIN on both pages',()=>{
+ const next=fixture('2027-01-01');
+ const expected=['gloss','nano_carbon','resin'];
+ for(const html of [publicMenu.summary(next),publicMenu.detail(next)]){
+  const positions=expected.map(key=>html.indexOf('>'+key+'</h'));
+  assert.ok(positions.every(p=>p>=0));
+  assert.ok(positions[0]<positions[1]&&positions[1]<positions[2]);
+ }
+ const old=publicMenu.detail(fixture('2026-10-13'));
+ assert.ok(old.indexOf('data-menu="fill_gloss"')<old.indexOf('data-menu="standard"'));
+ assert.ok(old.indexOf('data-menu="standard"')<old.indexOf('data-menu="premium"'));
+});
