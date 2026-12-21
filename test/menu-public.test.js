@@ -36,9 +36,9 @@ test('missing data and unsupported versions fail instead of displaying stale pri
 test('pages load only public menu script and retain consultation path',()=>{
  for(const [file,id,mode] of [['index.html','public-menu-summary','summary'],['pricing.html','public-menu-detail','detail']]){
   const h=fs.readFileSync(require.resolve('../'+file),'utf8');
-  assert.ok(h.includes('id="'+id+'"'));assert.ok(h.includes('src="./menu-public.js?v=20261214-2"'));assert.ok(h.includes('RADPublicMenu.mount'));
+  assert.ok(h.includes('id="'+id+'"'));assert.ok(h.includes('src="./menu-public.js?v='+(mode==='detail'?'20261221-1':'20261214-2')+'"'));assert.ok(h.includes('RADPublicMenu.mount'));
   for(const s of h.matchAll(/<script>([\s\S]*?)<\/script>/g))new vm.Script(s[1]);
-  assert.ok(h.includes('https://lin.ee/gdcz1XC'));
+  assert.ok(h.includes('https://lin.ee/ebe7C68'));
  }
 });
 test('API failure clears old data and offers consultation',async()=>{
