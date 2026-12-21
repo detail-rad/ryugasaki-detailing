@@ -4,7 +4,7 @@
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
  'use strict';
  const API='https://ryugasaki-line-bot.onrender.com/api/pricing';
- const LINE='https://lin.ee/gdcz1XC';
+ const LINE='https://lin.ee/ebe7C68';
  const BOOK='https://ryugasaki-line-bot.onrender.com/liff';
  const SIZES=['SS','S','M','L','LL','XL'];
  const OLD='2026-10-13',NEXT='2027-01-01';
