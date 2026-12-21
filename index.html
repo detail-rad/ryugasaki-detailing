@@ -1103,7 +1103,14 @@
 #public-menu-summary{display:contents}
 #public-menu-status{font-size:.85rem;line-height:1.6;}
 </style>
-</head>
+<style>
+#care{margin:auto;width:min(1080px,90%);padding:70px 0;scroll-margin-top:90px;color:#202725;line-height:1.8}
+#care h2{font:600 clamp(25px,4vw,42px)/1.45 serif;margin:12px 0 26px}
+#care h3{font-size:20px;margin:8px 0}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:22px;margin-bottom:44px}.choices article{border-top:2px solid #a8752d;padding-top:14px}.choices b,#care small{color:#865819;font-weight:600}
+#care .calc{background:#f2eee5;padding:clamp(12px,3vw,36px);max-width:740px;margin:24px auto}
+.sizes{display:flex;flex-wrap:wrap;gap:4px;margin:12px 0}.sizes input{position:absolute;opacity:0;width:1px}.sizes label{flex:1;text-align:center;background:white;padding:10px 0;cursor:pointer}.sizes input:checked+label{background:#202725;color:white}.sizes input:focus-visible+label{outline:3px solid #a8752d}
+.annual{order:2;width:100%;display:none}.sizes input:checked+label+.annual{display:block}.annual p{font-size:14px;margin:14px 0}.annual div{border-top:1px solid #cbc5b8;display:flex;align-items:center;justify-content:space-between;padding:12px 0;font-size:clamp(13px,2vw,16px)}.annual strong{font-size:clamp(17px,3vw,26px)}#care .go{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}#care .go a{background:#202725;color:white;padding:12px 18px}#care .go a+a{background:#246047}
+</style></head>
 <body>
     <header class="site-header">
         <div class="container header-inner">
@@ -1118,7 +1125,7 @@
                 <a href="#services">メニュー</a>
                 <a href="#faq">よくある質問</a>
                 <a href="https://www.instagram.com/ryugasaki_auto_detailing?igsh=ZndmeHBtOXhndGx4" target="_blank" rel="noopener noreferrer">Instagram</a>
-                <a class="header-line" href="https://lin.ee/gdcz1XC" target="_blank" rel="noopener noreferrer">公式LINEで相談</a>
+                <a class="header-line" href="https://lin.ee/ebe7C68" target="_blank" rel="noopener noreferrer">公式LINEで相談</a>
             </nav>
 
             <button class="menu-button" id="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false">
@@ -1133,7 +1140,7 @@
             <a href="#services">メニュー</a>
             <a href="#faq">よくある質問</a>
             <a href="https://www.instagram.com/ryugasaki_auto_detailing?igsh=ZndmeHBtOXhndGx4" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a class="header-line" href="https://lin.ee/gdcz1XC" target="_blank" rel="noopener noreferrer">公式LINEで相談・予約</a>
+            <a class="header-line" href="https://lin.ee/ebe7C68" target="_blank" rel="noopener noreferrer">公式LINEで相談・予約</a>
         </nav>
     </header>
 
@@ -1142,14 +1149,14 @@
             <div class="hero-copy">
                 <div class="hero-copy-inner">
                     <p class="eyebrow">Ryugasaki, Ibaraki</p>
-                    <h1 id="hero-title">週末、<br>一台ずつ。<span>車に合わせた手入れを。</span></h1>
+                    <h1 id="hero-title">週末、<br>一台ずつ。<span>この先も、綺麗に。</span></h1>
                     <p class="hero-description">
                         茨城県龍ケ崎市の、完全予約制カーディテーリング。<br>
-                        受付から引き渡しまで一人で担当し、車の状態を見ながら必要な工程を行います。
+                        いつもの洗車で落ちる汚れも、洗ったあとに残る水ジミも。お車を一緒に確認し、今日のお手入れと次の目安をご案内します。
                     </p>
                     <div class="hero-actions">
                         <a class="button button-line" href="./pricing.html#handwash">洗車の料金・予約方法を見る</a>
-                        <a class="button" href="#works">施工事例を見る</a>
+                        <a class="button" href="#care">メニューの選び方・年間費用</a>
                     </div>
                 </div>
             </div>
@@ -1169,7 +1176,12 @@
             </ul>
         </section>
 
-        <section class="about" id="about">
+        <section id="care"><small>CARE GUIDE　／　お手入れの選び方</small><h2>洗ったあとに、<br>何が残っていますか？</h2><p style="margin-bottom:28px">普段の洗車で落ちたように見えても、乾くとボンネットに薄い輪ジミが浮かぶことがあります。<br><br>定期メンテナンスでは、こうした跡が増えていないかを確認します。汚れの残り方を見て、普段の洗車で十分か、専用のケアが必要かをお伝えします。</p>
+<div class="choices"><article><b>砂ぼこりや雨の汚れが気になる</b><h3>手洗い洗車</h3>日常の汚れをやさしく洗い、純水ですすぎます。今の状態に満足している方は、まずはこちらから。</article><article><b>きれいなうちに手をかけたい</b><h3>予防メンテナンス</h3>普段の洗車で残りやすい軽い汚れを、酸性シャンプーでケア。季節の変わり目が目安です。</article><article><b>洗っても輪ジミが残る</b><h3>リセットメンテナンス</h3>固着した水ジミを専用剤でケアします。塗装の状態を確認し、洗浄で改善できる範囲をご説明します。</article></div>
+<div class="calc"><h3>サイズ別に見る、１年間の費用</h3>車のサイズを選ぶと、税込の合計が変わります。<div class="sizes" role="radiogroup" aria-label="車のサイズ"><input aria-label="SSサイズ" id="car0" type="radio" name="car" ><label for="car0">SS</label><div class="annual"><p>SSサイズ　予防 5,000円 ／ リセット 10,000円</p><div><span>年２回<br>半年ごとにリセット</span><strong>20,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>25,000円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>30,000円</strong></div></div><input aria-label="Sサイズ" id="car1" type="radio" name="car" ><label for="car1">S</label><div class="annual"><p>Sサイズ　予防 6,000円 ／ リセット 12,000円</p><div><span>年２回<br>半年ごとにリセット</span><strong>24,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>30,000円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>36,000円</strong></div></div><input aria-label="Mサイズ" id="car2" type="radio" name="car" ><label for="car2">M</label><div class="annual"><p>Mサイズ　予防 7,000円 ／ リセット 14,500円</p><div><span>年２回<br>半年ごとにリセット</span><strong>29,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>35,500円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>43,000円</strong></div></div><input aria-label="Lサイズ" id="car3" type="radio" name="car" checked><label for="car3">L</label><div class="annual"><p>Lサイズ　予防 8,000円 ／ リセット 17,000円</p><div><span>年２回<br>半年ごとにリセット</span><strong>34,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>41,000円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>50,000円</strong></div></div><input aria-label="LLサイズ" id="car4" type="radio" name="car" ><label for="car4">LL</label><div class="annual"><p>LLサイズ　予防 9,000円 ／ リセット 19,000円</p><div><span>年２回<br>半年ごとにリセット</span><strong>38,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>46,000円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>56,000円</strong></div></div><input aria-label="XLサイズ" id="car5" type="radio" name="car" ><label for="car5">XL</label><div class="annual"><p>XLサイズ　予防 10,000円 ／ リセット 21,500円</p><div><span>年２回<br>半年ごとにリセット</span><strong>43,000円</strong></div><div><span>年４回<br>リセット１回＋予防３回</span><strong>51,500円</strong></div><div><span>年４回<br>リセット２回＋予防２回</span><strong>63,000円</strong></div></div></div>
+<p>例えば初回にリセット、３か月後に予防。半年後に水ジミが少なければ、予防で済む場合もあります。次の施工はその都度ご相談ください。</p><small>都度払い。日常の洗車や追加オプションは別料金です。</small></div>
+<h3>サイズやメニューに迷ったら</h3>車種、普段の駐車場所、洗車の頻度をLINEでお知らせください。初回の内容と料金をご案内します。<div class="go"><a href="./pricing.html#handwash">料金表から予約へ</a><a href="https://lin.ee/ebe7C68">公式LINEで相談する</a></div><a href="#works">施工事例を見る →</a></section>
+<section class="about" id="about">
             <div class="container about-layout">
                 <div class="about-heading">
                     <p class="eyebrow">About RAD</p>
@@ -1370,7 +1382,7 @@
                 <div class="contact-box">
                     <h3>公式LINEから相談・予約</h3>
                     <p>車種・年式・希望日時と、気になる汚れや傷が分かる写真を送ってください。メニューが決まっていなくても大丈夫です。</p>
-                    <a class="button button-line" href="https://lin.ee/gdcz1XC" target="_blank" rel="noopener noreferrer">公式LINEにメッセージを送る</a>
+                    <a class="button button-line" href="https://lin.ee/ebe7C68" target="_blank" rel="noopener noreferrer">公式LINEにメッセージを送る</a>
                     <p class="contact-notes">※施工中や平日の本業中は返信が遅れる場合があります。<br>※詳しい住所はご予約確定時にお伝えします。</p>
                 </div>
             </div>
@@ -1387,7 +1399,7 @@
                 <div class="footer-links">
                     <a href="https://www.instagram.com/ryugasaki_auto_detailing?igsh=ZndmeHBtOXhndGx4" target="_blank" rel="noopener noreferrer">Instagram</a>
                     <a href="https://www.threads.com/@ryugasaki_auto_detailing" target="_blank" rel="noopener noreferrer">Threads</a>
-                    <a href="https://lin.ee/gdcz1XC" target="_blank" rel="noopener noreferrer">公式LINE</a>
+                    <a href="https://lin.ee/ebe7C68" target="_blank" rel="noopener noreferrer">公式LINE</a>
                 </div>
                 <p class="copyright">&copy; 2026 Ryugasaki Auto Detailing.</p>
 <details class="analytics-notice" style="font-size:13px;line-height:1.7;margin-top:12px"><summary>アクセス解析について</summary><p>当サイトでは、利用状況の把握とサービス改善のため Google Analytics を使用しています。Cookie 等を利用して閲覧ページ・流入元・端末等の利用情報が Google に送信されます。氏名や電話番号などを計測用に送信する設定は行っていません。広告のパーソナライズには利用しません。詳しくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener noreferrer">Google による情報の利用</a>、計測の無効化は <a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener noreferrer">オプトアウト アドオン</a>をご確認ください。</p></details>
@@ -1396,7 +1408,7 @@
     </footer>
 
     <div class="mobile-line">
-        <a href="https://lin.ee/gdcz1XC" target="_blank" rel="noopener noreferrer">LINEで空き状況・料金を相談</a>
+        <a href="https://lin.ee/ebe7C68" target="_blank" rel="noopener noreferrer">LINEで空き状況・料金を相談</a>
     </div>
 
     <script>
